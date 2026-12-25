@@ -1,5 +1,7 @@
 # Final Project 2
 
+# Assignment Instruction
+
 Project Assignment:  Azure API Endpoint Creation
 Project Objective
 Develop a Machine Learning model using a dataset of your choice (e.g., Breast Cancer dataset or another suitable dataset), deploy the trained model to Microsoft Azure, and create a real-time inference endpoint that can be accessed through an API from your local computer.
@@ -40,4 +42,15 @@ Important: Make sure your endpoint is deployed, running, and accessible during y
 Best,
 
 NN
+
+#################################
+
+# Answer 
+
+
+
+
+
+
+
 
